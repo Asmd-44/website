@@ -106,7 +106,7 @@ The system uses the following hardware components:
 
 ## Schematics
 
-![Hardware Schematic](music_box_rhythm_game.svg)
+![Hardware Schematic](SCHM.webp)
 
 ---
 
